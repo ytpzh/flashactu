@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+
+        <meta charset="utf-8">
+        <title>FlashACTU</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet" >
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>   
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2./dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+        <!-- Masonry -->
+        <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async></script>
+        <!-- Font Awesome -->
+        <script src="https://kit.fontawesome.com/14273d579a.js" crossorigin="anonymous"></script>
+
+    </head>
+    
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-md fixed-top navbar-light rounded-5 bg-light"> 
+
+        <div class="container">
+            <a class="nav-brand btn text-uppercase fw-bold" href="#top"> 
+                <span class=" p-2 rounded-3 text-light" style="background-color: #5287AB;"> <img src="img/loupe.svg" width="30" height="30" alt="accueil"> FlashActu </span>
+            </a>
+            
+            <button class="navbar-toggler" style="background-color: #5287AB;"
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+                >
+                <span class="navbar-toggler-icon navbar-dark"></span>
+            </button>
+
+            <!-- Menus navbar -->
+            <div class="collapse navbar-collapse text-center justify-content-end" id="navbarNav" >
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link " href="./index.html#top">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#tendance">Tendance</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#infosflash">Infos FLASH</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./articles.html">Articles</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="./contact.html">Nous contacter</a>
+                  </li>                        
+                </ul>
+            </div>          
+
+        </div>
+    </nav>
+
+    <!-- En-tête -->
+    <div id="top" class="container-fluid p-5 text-white text-center" style="background-color: #5287AB;">
+        <br><br><h1>Bienvenue sur FlashActu</h1>
+        <p>Les actus flash dégentés et en temps réel</p> 
+    </div>
+
+
+  <div id="articles" class="container-fluid p-5 text-center">
+    <div class="text-center "><h1>Nos articles</h1></div>
+    <br>
+    <div class="row row-cols-sm-3" data-masonry="{&quot;percentPosition&quot;: true }" style="position: relative; height: 1044px;">
+      
+      <!-- Carte 1 -->
+      <div class="col-sm-4 col-lg-4 mb-4"> 
+        <a class="btn" href="./articles/groland-sarbacane.html">
+        <div class="card">
+          <img class="card-img-top" src="img/groland.jpg"></img>
+          <div class="card-body">
+            <h5 class="card-title">Drame au Groland</h5>
+            <p class="card-text">Il s'étouffe en essayant sa sarbacane en papier, ça tourne mal pour lui. Ce Mardi [...]</p>
+            <p class="card-text"><small class="text-muted">Aujourd'hui à 09:08</small></p>
+          </div>
+        </div>
+        </a>  
+      </div>
+
+      <!-- Carte 2 -->
+      <div class="col-sm-4 mb-4">
+        <div class="card p-3">
+          <figure class="p-3 mb-0">
+            <blockquote class="blockquote">
+              <p>Retrouvez toute l'actualité sur notre application</p>
+            </blockquote>
+            <figcaption class="blockquote-footer mb-0 text-muted">
+              Via <cite title="Source Title">FlashACTU</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Carte 3 -->
+      <div class="col-sm-4 mb-4">
+        <a class="btn" href="./articles/boulangerie-paris.html">
+        <div class="card">
+          <img class="card-img-top" src="img/paris-boulangerie.jpg"></img>
+          <div class="card-body">
+            <h5 class="card-title">Attaque sauvage à Paris</h5>
+            <p class="card-text">En réanimation, il se fait attaquer pour avoir dit "chocolatine" dans une boulangerie parisienne</p>
+            <p class="card-text"><small class="text-muted">19/11/22</small></p>
+          </div>
+        </div>
+        </a>
+      </div>
+
+      <!-- Carte 4 -->
+      <div class="col-sm-4 mb-4">
+        <div class="card text-white text-center p-3" style="background-color: #5287AB;">
+          <figure class="mb-0">
+            <blockquote class="blockquote">
+              <p>Marre des publicités ? Adhérez au programme membre.</p>
+            </blockquote>
+            <figcaption class="blockquote-footer mb-0 text-white">
+              Via <cite title="Source Title">FlashACTU</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Carte 5 -->
+      <div class="col-sm-4 mb-4">
+        <a class="btn" href="./articles/lille-peripherique.html">
+        <div class="card">
+          <img class="card-img-top" src="img/Lille-autoroute.jpg"></img>
+          <div class="card-body">    
+            <h5 class="card-title">Périphérique Lillois</h5>
+            <p class="card-text">L'accident d'un poids-lourd contenant des bierres Belges sème la pagaille sur le périphérique de Lille. [...]</p>
+            <p class="card-text"><small class="text-muted">18/11/22</small></p>
+          </div>
+        </div>
+        </a>
+      </div>
+
+      <!-- Carte 6 -->
+      <div class="col-sm-4 mb-4">
+        <div class="card">
+          <img class="rounded-1" src="img/flashactus-slogan.png">
+        </div>
+      </div>
+
+      <!-- Carte 7 -->
+      <div class="col-sm-4 mb-4">
+        <a class="btn" href="./articles/chien-auvolant.html">
+        <div class="card">
+          <img class="card-img-top" src="img/chien-voiture.jpg"></img>
+          <div class="card-body">
+            <h5 class="card-title">Chien au volant</h5>
+            <p class="card-text">Un chien a été aperçu au volant d'une voiture ce lundi près de Vannes. Il a été [...]</p>
+            <p class="card-text"><small class="text-muted">Hier à 10:11</small></p>
+          </div>
+        </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+    <!-- Footer -->
+    <div class="container-fluid p-5 text-white text-center" style="background-color: #5287AB;">
+      FlashActu - 2022<br>© COPYRIGHT 2022 - Tous Droits Réservés<br>
+      <a href="./contact.html" class="text-white">Nous contacter</a>
+    </div>
+
+</html>
