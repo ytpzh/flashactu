@@ -7,4 +7,4 @@ It can contain major **mistakes and bugs**.
 I'm not responsible for any bugs caused, and **I will not keep this code updated**.
 
 ## Overview
-This site is accessible from the URL: https://flashactu.pzh.fr
+This website is accessible from the URL: https://flashactu.pzh.fr
